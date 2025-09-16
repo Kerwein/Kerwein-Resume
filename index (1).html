@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kerwein T. Padrenas - Programmer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        .container {
+            display: flex;
+            background: #fff;
+            max-width: 900px;
+            margin: 0 auto;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .left-column, .right-column {
+            padding: 30px;
+        }
+        .left-column {
+            flex: 2;
+            
+        }
+        .right-column {
+            flex: 1;
+            padding-top: 30px;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 0;
+            color: #333;
+        }
+        h2 {
+            font-size: 1.2em;
+            color: #666;
+            margin-top: 5px;
+            font-weight: normal;
+        }
+        .section-title {
+            font-size: 1.2em;
+            color: #555;
+            padding-bottom: 5px;
+            background-color: #e0e0e0;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-weight: bold;
+            padding-left: 5px;
+            border-bottom: none;
+        }
+        .about-me p {
+            font-size: 0.9em;
+            color: #555;
+        }
+        .experience .job-title {
+            font-size: 1em;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        .experience .date {
+            font-size: 0.9em;
+            color: #888;
+        }
+        .experience ul {
+            list-style-type: disc;
+            padding-left: 20px;
+            font-size: 0.9em;
+            color: #555;
+        }
+        .experience li {
+            margin-bottom: 5px;
+        }
+        .contact-info p {
+            margin: 5px 0;
+            font-size: 0.9em;
+            color: #555;
+        }
+        .contact-info i {
+            margin-right: 10px;
+            color: #555;
+        }
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            margin-bottom: 20px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .skills ul, .education ul, .language ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+        .skills li, .education li, .language li {
+            margin-bottom: 5px;
+            font-size: 0.9em;
+            color: #555;
+        }
+        .skills li::before {
+            content: "•";
+            color: #333;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+        .education .school-name {
+            font-weight: bold;
+            font-size: 0.9em;
+            color: #333;
+        }
+        .education .school-dates {
+            font-size: 0.8em;
+            color: #888;
+        }
+        .language li::before {
+            content: "•";
+            color: #333;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+        .header-text {
+            flex-grow: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="left-column">
+            <div class="header">
+                <div class="header-text">
+                    <h1>KERWEIN T.<br>PADREÑAS</h1>
+                    <h2>PROGRAMMER</h2>
+                </div>
+            </div>
+
+            <div class="about-me">
+                <h3 class="section-title">ABOUT ME</h3>
+                <p>Professional programmer with more than 7 years of experience in developing web application. Sucessful in team work and increasing business profit for years.</p>
+            </div>
+
+            <div class="experience">
+                <h3 class="section-title">EXPERIENCE</h3>
+                <div>
+                    <div class="job-title">Senior Software Programmer</div>
+                    <div class="date">2021-2024</div>
+                    <ul>
+                        <li>I Developed and deployed various internal web applications.</li>
+                        <li>I Designed and supported enterprise-level internet scale solutions hosted on cloud and on-premise technologies.</li>
+                        <li>I led the optimization effort and realized a total savings of USD 5M per year.</li>
+                        <li>I implemented service auto heal system to auto-recover services from failures.</li>
+                        <li>I Eliminated 2000+ servicefailure alerts and reached 200+ ticket reduction.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="right-column">
+            <img src="Messenger_creation_3812768515704302.jpeg" alt="Kerwein T. Padrenas profile picture" class="profile-pic">
+
+            <div class="contact-info">
+                <p>09300655586</p>
+                <p>kpadrenaz09@gmail.com</p>
+                <p>405-B Anabu 1-C Imus<br>Cavite</p>
+            </div>
+
+            <div class="education">
+                <h3 class="section-title">EDUCATION</h3>
+                <ul>
+                    <li>
+                        <div class="school-name">GEN. EMILIO AGUINALDO NHS</div>
+                        <div class="school-dates">2021-2024</div>
+                    </li>
+                    <li>
+                        <div class="school-name">UNIDA CHRISTIAN COLLEGES</div>
+                        <div class="school-dates">2025-2027</div>
+                    </li>
+                    <li>
+                        <div class="school-name">POLYTECHNIC UNIVERSITY</div>
+                        <div class="school-dates">2028-2031</div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="skills">
+                <h3 class="section-title">SKILLS</h3>
+                <ul>
+                    <li>Website Software Builder</li>
+                    <li>Analytical Thinking</li>
+                    <li>JavaScript</li>
+                    <li>Phython</li>
+                    <li>C++</li>
+                    <li>Operating system software</li>
+                    <li>Excellent interpersonal skills</li>
+                </ul>
+            </div>
+
+            <div class="language">
+                <h3 class="section-title">LANGUAGE</h3>
+                <ul>
+                    <li>English</li>
+                    <li>French</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
